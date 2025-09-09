@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Interactive Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>JavaScript Interactive Elements</h1>
+
+  <!-- Light/Dark Mode Toggle -->
+  <section>
+    <h2>Theme Toggle</h2>
+    <button id="toggleTheme">Switch Theme</button>
+  </section>
+
+  <!-- FAQ Section -->
+  <section>
+    <h2>FAQ Section</h2>
+    <div class="faq">
+      <h3 class="faq-question">What is JavaScript?</h3>
+      <p class="faq-answer hidden">JavaScript makes web pages interactive!</p>
+    </div>
+    <div class="faq">
+      <h3 class="faq-question">What is the DOM?</h3>
+      <p class="faq-answer hidden">The DOM is the Document Object Model.</p>
+    </div>
+  </section>
+
+  <!-- Form Validation -->
+  <section>
+    <h2>Signup Form</h2>
+    <form id="signupForm">
+      <label>Name: <input type="text" id="name"></label>
+      <span class="error" id="nameError"></span><br>
+
+      <label>Email: <input type="text" id="email"></label>
+      <span class="error" id="emailError"></span><br>
+
+      <label>Password: <input type="password" id="password"></label>
+      <span class="error" id="passwordError"></span><br>
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="successMsg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
